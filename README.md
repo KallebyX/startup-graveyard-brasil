@@ -6,10 +6,17 @@ Um acervo comunitário de encerramentos de startups e operações tecnológicas 
 
 **47 registros iniciais · 2000–2026 · fontes públicas**
 
+## Cemitério de startups brasileiras: casos, motivos e dados abertos
+
+Consulte histórias de encerramentos, post-mortems e operações descontinuadas no Brasil. O acervo é voltado a fundadores, investidores, pesquisadores e contribuidores de código aberto.
+
 ## Explore o acervo
 
 **[Abra o portal público](https://kallebyx.github.io/startup-graveyard-brasil/)** · [Discussão de lançamento](https://github.com/KallebyX/startup-graveyard-brasil/discussions/1)
 
+- [Casos completos em HTML, com links permanentes](https://kallebyx.github.io/startup-graveyard-brasil/casos.html)
+- [FAQ, metodologia e como citar](https://kallebyx.github.io/startup-graveyard-brasil/dados.html)
+- [Índice legível por IA (llms.txt)](https://kallebyx.github.io/startup-graveyard-brasil/llms.txt)
 - [Base em JSON](data/startups.json) — para pesquisa, análise e automação.
 - [Base em CSV](data/startups.csv) — para planilhas e visualização.
 - [Metodologia](METHODOLOGY.md) — critérios, limitações e classificação.
@@ -35,6 +42,8 @@ python3 scripts/validate.py
 ```
 
 ## Como ajudar
+
+[Primeira tarefa para voluntários](https://github.com/KallebyX/startup-graveyard-brasil/issues/2) · [Comunidade](https://github.com/KallebyX/startup-graveyard-brasil/discussions/1). Não é necessário programar: contribua com uma fonte pública, uma correção ou um relato documentado.
 
 1. Procure por uma startup encerrada que ainda não esteja no acervo.
 2. Localize anúncio oficial, relato do fundador, decisão judicial ou reportagem confiável.
