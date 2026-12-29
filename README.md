@@ -1,5 +1,17 @@
 # Startup Graveyard Brasil
 
+**EN — What remains when a startup shuts down.** A community-maintained, source-linked
+archive of Brazilian startup shutdowns and discontinued technology operations, with
+documented causes and lessons for the entrepreneurial ecosystem. Open data (JSON/CSV),
+methodology and contribution guide in this repository; contributions and
+evidence-based corrections are welcome. Status: active, launched December 2026.
+License: MIT (see `LICENSE`). Full documentation below, in Portuguese.
+
+**PT — O que fica quando uma startup fecha.** Acervo comunitário, com fontes, de
+encerramentos de startups brasileiras. Documentação completa abaixo.
+
+---
+
 **O que fica quando uma startup fecha.**
 
 Um acervo comunitário de encerramentos de startups e operações tecnológicas no Brasil. Inspirado na ideia histórica do Dot-Com Graveyard, o projeto pretende combater o viés de sobrevivência e preservar aprendizados do ecossistema empreendedor.
