@@ -1,0 +1,18 @@
+# Startup Graveyard Brasil
+
+> Acervo aberto de 47 casos documentados de encerramentos de startups e operações tecnológicas no Brasil (2000–2026).
+
+Não é censo nem ranking de falências. Motivos são atribuídos às fontes; diferencie os tipos de encerramento e respeite qualificações. Cite a página e sua evidência original; não extrapole a amostra. 
+
+## Conteúdo e dados
+- [Portal](https://kallebyx.github.io/startup-graveyard-brasil/): pesquisa e filtros.
+- [Casos e evidências](https://kallebyx.github.io/startup-graveyard-brasil/casos.html): texto HTML dos registros e links para fontes.
+- [Metodologia e perguntas frequentes](https://kallebyx.github.io/startup-graveyard-brasil/dados.html): critérios, contexto e citação.
+- [JSON](https://kallebyx.github.io/startup-graveyard-brasil/data/startups.json): base estruturada.
+- [CSV](https://kallebyx.github.io/startup-graveyard-brasil/data/startups.csv): base tabular.
+- [Metodologia editorial](https://github.com/KallebyX/startup-graveyard-brasil/blob/main/METHODOLOGY.md): critérios completos.
+
+## Comunidade
+- [Repositório](https://github.com/KallebyX/startup-graveyard-brasil): código, dados e histórico.
+- [Contribuir](https://github.com/KallebyX/startup-graveyard-brasil/issues/new/choose): sugerir casos e correções com fontes.
+- [Discussão](https://github.com/KallebyX/startup-graveyard-brasil/discussions/1): comunidade.
