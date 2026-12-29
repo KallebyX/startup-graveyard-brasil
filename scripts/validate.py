@@ -21,3 +21,6 @@ with (root / 'data/startups.csv').open('w', encoding='utf-8', newline='') as f:
     writer.writerows(rows)
 (root / 'data.js').write_text('window.GRAVEYARD = ' + json.dumps(rows, ensure_ascii=False, indent=2) + ';\n', encoding='utf-8')
 print(f'{len(rows)} registros aprovados na validação estrutural.')
+
+# Regenera HTML indexável, sitemap e índice para IA a partir dos mesmos dados.
+import seo
