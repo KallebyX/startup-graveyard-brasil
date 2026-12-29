@@ -8,6 +8,8 @@ Um acervo comunitário de encerramentos de startups e operações tecnológicas 
 
 ## Explore o acervo
 
+**[Abra o portal público](https://kallebyx.github.io/startup-graveyard-brasil/)** · [Discussão de lançamento](https://github.com/KallebyX/startup-graveyard-brasil/discussions/1)
+
 - [Base em JSON](data/startups.json) — para pesquisa, análise e automação.
 - [Base em CSV](data/startups.csv) — para planilhas e visualização.
 - [Metodologia](METHODOLOGY.md) — critérios, limitações e classificação.
